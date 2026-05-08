@@ -1,0 +1,9 @@
+.aider*
+.env*
+*.fasl
+*.lx64fsl
+*.dfsl
+*.pfsl
+*.dvl
+*.dxl
+__pycache__/
