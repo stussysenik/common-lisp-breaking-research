@@ -181,13 +181,106 @@
    #:beat-division
    #:syncopation-score
 
-   ;; -- SKELETON FRAME (from Python bridge) --
-   #:skeleton-frame
-   #:make-skeleton-frame
-   #:skeleton-frame-p
-   #:frame-number
-   #:frame-timestamp
-   #:frame-joint-positions
-   #:frame-joint-velocities
-   #:joint-world-position
-   #:joint-world-velocity))
+    ;; -- SKELETON FRAME (from Python bridge) --
+    #:skeleton-frame
+    #:make-skeleton-frame
+    #:skeleton-frame-p
+    #:frame-number
+    #:frame-timestamp
+    #:frame-joint-positions
+    #:frame-joint-velocities
+    #:joint-world-position
+    #:joint-world-velocity
+
+    ;; -- BURN --
+    #:*crash-types*
+    #:crash-event
+    #:make-crash-event
+    #:crash-event-p
+    #:crash-detect
+    #:expected-burn
+    #:make-expected-burn
+    #:burn-model
+    #:*default-burn-model*
+    #:compute-ebp
+    #:steeze-profile
+    #:make-steeze-profile
+    #:compute-steeze
+    #:response
+    #:make-response
+    #:analyze-response
+    #:response-quality
+    #:response-quality-score
+    #:*response-types*
+    #:cypher-state
+    #:make-cypher-state
+    #:*global-cypher*
+    #:update-cypher-temperature
+    #:cypher-is-hot-p
+    #:compute-surprise
+    #:init-burn
+
+    ;; -- PSYCHOACOUSTICS --
+    #:*frequency-bands*
+    #:*frequency-dominance-map*
+    #:*kill-types*
+    #:beat-kill
+    #:make-beat-kill
+    #:beat-kill-p
+    #:frequency-frame
+    #:make-frequency-frame
+    #:frequency-frame-p
+    #:band-move-congruence
+    #:*band-move-congruence*
+    #:recommend-band-for-move
+    #:detect-beat-kill
+    #:music-congruence
+    #:make-music-congruence
+    #:compute-music-congruence
+    #:compute-band-congruence
+    #:phase-boundary-alignment
+    #:*frequency-emotion-map*
+    #:frequency-emotion
+    #:dominant-emotions-for-band
+    #:recommend-move-for-band
+    #:psychoacoustic-profile
+    #:make-psychoacoustic-profile
+    #:analyze-psychoacoustic-style
+    #:init-psychoacoustics
+
+    ;; -- KNOWLEDGE-HOUSE --
+    #:dancer-profile
+    #:make-dancer-profile
+    #:dancer-profile-p
+    #:knows-move-p
+    #:move-proficiency
+    #:add-move-to-repertoire
+    #:identify-signature-moves
+    #:update-dancer-after-battle
+    #:*dancer-registry*
+    #:register-dancer
+    #:find-dancer
+    #:list-dancers
+    #:battle-record
+    #:make-battle-record
+    #:battle-record-p
+    #:round-result
+    #:make-round-result
+    #:round-strategy
+    #:make-round-strategy
+    #:battle-game
+    #:make-battle-game
+    #:compute-round-payoff
+    #:dominant-strategy
+    #:compute-mixed-strategy-nash
+    #:analyze-battle-game
+    #:brace-battle
+    #:make-brace-battle
+    #:brace-dancer
+    #:make-brace-dancer
+    #:brace-round
+    #:make-brace-round
+    #:import-brace-battle
+    #:head-to-head-record
+    #:predict-battle-outcome
+    #:init-knowledge-house))

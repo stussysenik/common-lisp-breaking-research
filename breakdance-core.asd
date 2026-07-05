@@ -14,4 +14,7 @@
                              (:file "moves")
                              (:file "grammar")
                              (:file "battle")
-                             (:file "rhythm")))))
+                             (:file "rhythm")
+                             (:file "burn")
+                             (:file "psychoacoustics")
+                             (:file "knowledge-house")))))
